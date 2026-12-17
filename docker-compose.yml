@@ -1,0 +1,41 @@
+services:
+  db:
+    image: postgres:16
+    container_name: zenalyst_postgres
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-zenalyst}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-zenalyst_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-zenalyst_mis}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-zenalyst} -d ${POSTGRES_DB:-zenalyst_mis}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: zenalyst_app
+    working_dir: /app
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    environment:
+      PYTHONPATH: /app
+      POSTGRES_HOST: db
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-zenalyst}:${POSTGRES_PASSWORD:-zenalyst_secret}@db:5432/${POSTGRES_DB:-zenalyst_mis}
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

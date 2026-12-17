@@ -1,0 +1,752 @@
+source,record_id,exception_type,note
+bank,T26070200004,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300005,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300008,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300013,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300015,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300020,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300022,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300024,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300026,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300029,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300031,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300034,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300036,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300040,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300043,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300044,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300045,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300046,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300047,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300048,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300049,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300050,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070300051,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070400053,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070600057,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700061,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700063,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700067,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700070,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700071,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700072,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700076,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700078,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070700079,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26070800080,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071000085,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071000089,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071000092,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071100097,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071100098,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071300102,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400110,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400113,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400114,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400116,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400118,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400121,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400124,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400126,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400130,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071400138,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071500139,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700146,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700147,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700149,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700152,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700157,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700161,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700163,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700164,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700167,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700169,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071700170,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26071800171,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072000172,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072000174,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072000178,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100182,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100184,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100189,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100193,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100195,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100198,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100200,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100206,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100208,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100210,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072100211,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072200215,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400222,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400223,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400225,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400228,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400230,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400233,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400235,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072400236,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072700242,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800248,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800251,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800254,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800255,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800256,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800257,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800259,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800261,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800265,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800268,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800272,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800275,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800278,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800280,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800282,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800285,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800288,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26072800289,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073000294,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100296,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100299,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100301,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100302,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100305,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100310,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100312,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100314,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100316,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100318,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100320,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100322,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100325,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100327,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100328,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26073100329,unmatched,BANK_TRANSACTION_UNMATCHED: Bank charge not booked in Tally
+bank,T26080400340,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400343,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400344,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400348,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400351,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400353,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400355,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400364,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400367,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400368,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400370,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400372,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400374,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400375,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400376,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080400377,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080500379,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700387,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700390,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700393,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700398,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700399,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700400,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26080700401,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081000405,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081000406,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100411,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100413,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100415,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100418,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100422,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100426,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100428,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100430,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100432,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100435,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100437,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100439,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100440,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081100442,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081200447,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081300449,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400450,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400454,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400457,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400459,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400462,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400465,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400467,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400469,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400471,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081400473,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081700479,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081700482,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081700483,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800487,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800489,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800493,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800494,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800495,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800496,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800497,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800498,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800501,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800504,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800507,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800512,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800516,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800518,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800520,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800522,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800523,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800524,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800526,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800530,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800531,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800532,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800533,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081800534,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26081900538,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082000542,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100547,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100549,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100552,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100554,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100556,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100559,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082100562,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082400566,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082400567,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082400568,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500572,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500576,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500577,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500578,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500580,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500582,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500584,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500586,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500589,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500592,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500594,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500596,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500597,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500598,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500601,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500603,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500605,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082500606,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800616,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800617,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800619,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800625,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800626,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800627,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800629,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800631,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800633,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800637,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082800640,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26082900644,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26083100646,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26083100656,unmatched,BANK_TRANSACTION_UNMATCHED: Bank charge not booked in Tally
+bank,T26090100660,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100662,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100663,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100664,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100666,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100673,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100675,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100676,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100678,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100680,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090100682,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400687,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400691,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400693,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400694,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400696,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400698,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400702,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400704,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400706,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400708,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400711,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400713,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400716,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090400718,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090500722,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090500723,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090500725,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090700727,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090700728,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800733,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800736,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800737,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800738,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800740,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800748,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800751,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26090800752,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091100761,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091100769,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091100771,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091100776,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091100780,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091100782,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091400789,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500794,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500796,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500799,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500806,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500807,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500808,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500810,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500814,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500818,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500822,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500824,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500826,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500828,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500831,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500832,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500834,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091500835,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800844,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800846,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800847,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800848,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800857,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800859,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800861,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800863,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26091800867,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092100868,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092100870,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092100872,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200875,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200878,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200881,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200883,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200885,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200886,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200887,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200891,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200896,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200899,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200901,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200904,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200906,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200908,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200909,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092200912,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092300917,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092300918,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092400921,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092500928,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092500933,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092500935,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092500937,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092500938,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092500940,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092600942,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900948,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900950,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900952,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900953,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900962,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900968,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900970,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900971,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900973,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900974,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26092900976,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26093000978,unmatched,BANK_TRANSACTION_UNMATCHED: Bank line has no link to the books
+bank,T26093000981,unmatched,BANK_TRANSACTION_UNMATCHED: Bank charge not booked in Tally
+tally,PMT-1794,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2251.00) ROUND_HALF_UP"
+tally,PMT-1795,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (7129.00) ROUND_HALF_UP"
+tally,PMT-1797,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1798,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (20454.00) ROUND_HALF_UP"
+tally,PMT-1799,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (45.00) ROUND_HALF_UP"
+tally,PMT-1800,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (167.00) ROUND_HALF_UP"
+tally,PMT-1802,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (311.00) ROUND_HALF_UP"
+tally,PMT-1810,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1207.00) ROUND_HALF_UP"
+tally,PMT-1813,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (663.00) ROUND_HALF_UP"
+tally,PMT-1816,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2053.00) ROUND_HALF_UP"
+tally,PMT-1818,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1819,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4287.00) ROUND_HALF_UP"
+tally,PMT-1820,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (391.00) ROUND_HALF_UP"
+tally,PMT-1821,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1823,needs_review,Ambiguous candidates: 5100078424 (0.73) vs 5100078491 (0.73)
+tally,PMT-1824,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5779.00) ROUND_HALF_UP"
+tally,PMT-1825,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (2510.00) ROUND_HALF_UP"
+tally,PMT-1826,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1827,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (38.00) ROUND_HALF_UP"
+tally,PMT-1828,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (100.00) ROUND_HALF_UP"
+tally,PMT-1833,needs_review,Combined candidate pool (7) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-1835,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5876.00) ROUND_HALF_UP"
+tally,PMT-1836,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1322.00) ROUND_HALF_UP"
+tally,PMT-1837,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1609.00) ROUND_HALF_UP"
+tally,PMT-1838,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3216.00) ROUND_HALF_UP"
+tally,PMT-1839,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (232.00) ROUND_HALF_UP"
+tally,PMT-1840,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1841,duplicate,Same payment entered twice (see PMT-1831)
+tally,PMT-1846,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2459.00) ROUND_HALF_UP"
+tally,PMT-1848,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1624.00) ROUND_HALF_UP"
+tally,PMT-1849,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (540.00) ROUND_HALF_UP"
+tally,PMT-1851,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3361.00) ROUND_HALF_UP"
+tally,PMT-1852,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3353.00) ROUND_HALF_UP"
+tally,PMT-1855,needs_review,Ambiguous candidates: 5100078317 (0.75) vs 5100078350 (0.75)
+tally,PMT-1857,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2706.00) ROUND_HALF_UP"
+tally,PMT-1861,needs_review,Ambiguous candidates: 5100078334 (0.75) vs 5100078369 (0.75)
+tally,PMT-1862,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1864,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (479.00) ROUND_HALF_UP"
+tally,PMT-1866,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (20.00) ROUND_HALF_UP"
+tally,PMT-1867,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (806.00) ROUND_HALF_UP"
+tally,PMT-1869,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (139.00) ROUND_HALF_UP"
+tally,PMT-1870,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (142.00) ROUND_HALF_UP"
+tally,PMT-1874,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1705.00) ROUND_HALF_UP"
+tally,PMT-1875,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (936.00) ROUND_HALF_UP"
+tally,PMT-1876,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2303.00) ROUND_HALF_UP"
+tally,PMT-1877,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1669.00) ROUND_HALF_UP"
+tally,PMT-1878,needs_review,Amount mismatch or insufficient evidence
+tally,PMT-1879,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1880,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1881,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (124.00) ROUND_HALF_UP"
+tally,PMT-1882,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (67.00) ROUND_HALF_UP"
+tally,PMT-1883,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (578.00) ROUND_HALF_UP"
+tally,PMT-1885,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1886,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (196.00) ROUND_HALF_UP"
+tally,PMT-1888,amount_mismatch,Amount mismatch: voucher 105686.66 vs bank 105668.66
+tally,PMT-1889,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (32.00) ROUND_HALF_UP"
+tally,PMT-1892,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (183.00) ROUND_HALF_UP"
+tally,PMT-1893,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (329.00) ROUND_HALF_UP"
+tally,PMT-1894,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1565.00) ROUND_HALF_UP"
+tally,PMT-1896,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (4741.00) ROUND_HALF_UP"
+tally,PMT-1898,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1900,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4560.00) ROUND_HALF_UP"
+tally,PMT-1901,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (21102.00) ROUND_HALF_UP"
+tally,PMT-1905,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (71.00) ROUND_HALF_UP"
+tally,PMT-1907,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1908,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (180.00) ROUND_HALF_UP"
+tally,PMT-1910,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (86.00) ROUND_HALF_UP"
+tally,PMT-1911,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (30.00) ROUND_HALF_UP"
+tally,PMT-1912,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (69.00) ROUND_HALF_UP"
+tally,PMT-1914,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1917,needs_review,Ambiguous candidates: 5100078366 (0.75) vs 5100078414 (0.75)
+tally,PMT-1925,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1926,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1082.00) ROUND_HALF_UP"
+tally,PMT-1928,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1929,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (104.00) ROUND_HALF_UP"
+tally,PMT-1931,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1932,needs_review,Ambiguous candidates: 5100078388 (0.75) vs 5100078409 (0.75)
+tally,PMT-1936,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (113.00) ROUND_HALF_UP"
+tally,PMT-1941,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2711.00) ROUND_HALF_UP"
+tally,PMT-1943,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3281.00) ROUND_HALF_UP"
+tally,PMT-1945,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (63.00) ROUND_HALF_UP"
+tally,PMT-1946,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2253.00) ROUND_HALF_UP"
+tally,PMT-1947,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1072.00) ROUND_HALF_UP"
+tally,PMT-1948,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1952,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1953,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1954,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (240.00) ROUND_HALF_UP"
+tally,PMT-1955,needs_review,Ambiguous candidates: 5100078429 (0.75) vs 5100078536 (0.75)
+tally,PMT-1960,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (71.00) ROUND_HALF_UP"
+tally,PMT-1961,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (46.00) ROUND_HALF_UP"
+tally,PMT-1963,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1552.00) ROUND_HALF_UP"
+tally,PMT-1964,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4859.00) ROUND_HALF_UP"
+tally,PMT-1966,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (9419.00) ROUND_HALF_UP"
+tally,PMT-1967,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5191.00) ROUND_HALF_UP"
+tally,PMT-1968,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2657.00) ROUND_HALF_UP"
+tally,PMT-1970,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2426.00) ROUND_HALF_UP"
+tally,PMT-1971,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1976,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2604.00) ROUND_HALF_UP"
+tally,PMT-1977,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1978,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (274.00) ROUND_HALF_UP"
+tally,PMT-1980,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-1982,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (246.00) ROUND_HALF_UP"
+tally,PMT-1983,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (126.00) ROUND_HALF_UP"
+tally,PMT-1988,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1643.00) ROUND_HALF_UP"
+tally,PMT-1989,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1405.00) ROUND_HALF_UP"
+tally,PMT-1992,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (679.00) ROUND_HALF_UP"
+tally,PMT-1995,needs_review,Combined candidate pool (10) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2000,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (343.00) ROUND_HALF_UP"
+tally,PMT-2002,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3561.00) ROUND_HALF_UP"
+tally,PMT-2004,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (189.00) ROUND_HALF_UP"
+tally,PMT-2006,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (115.00) ROUND_HALF_UP"
+tally,PMT-2008,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (817.00) ROUND_HALF_UP"
+tally,PMT-2009,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (97.00) ROUND_HALF_UP"
+tally,PMT-2011,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2014,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (132.00) ROUND_HALF_UP"
+tally,PMT-2015,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (69.00) ROUND_HALF_UP"
+tally,PMT-2018,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2020.00) ROUND_HALF_UP"
+tally,PMT-2019,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2846.00) ROUND_HALF_UP"
+tally,PMT-2020,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2092.00) ROUND_HALF_UP"
+tally,PMT-2021,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2956.00) ROUND_HALF_UP"
+tally,PMT-2022,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2023,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (10839.00) ROUND_HALF_UP"
+tally,PMT-2024,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2025,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2026,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2027,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2029,needs_review,Ambiguous candidates: 5100078506 (0.72) vs 5100078660 (0.72)
+tally,PMT-2031,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (183.00) ROUND_HALF_UP"
+tally,PMT-2033,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (415.00) ROUND_HALF_UP"
+tally,PMT-2035,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2263.00) ROUND_HALF_UP"
+tally,PMT-2039,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2040,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (772.00) ROUND_HALF_UP"
+tally,PMT-2041,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (801.00) ROUND_HALF_UP"
+tally,PMT-2042,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2043,duplicate,Same payment entered twice (see PMT-2030)
+tally,PMT-2044,needs_review,Combined candidate pool (14) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2049,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1213.00) ROUND_HALF_UP"
+tally,PMT-2052,needs_review,Ambiguous candidates: 5100078592 (0.72) vs 5100078593 (0.72)
+tally,PMT-2054,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (119.00) ROUND_HALF_UP"
+tally,PMT-2056,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2059,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (64.00) ROUND_HALF_UP"
+tally,PMT-2064,needs_review,Amount mismatch or insufficient evidence
+tally,PMT-2066,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2655.00) ROUND_HALF_UP"
+tally,PMT-2067,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (16432.00) ROUND_HALF_UP"
+tally,PMT-2068,needs_review,Ambiguous candidates: 5100078845 (0.74) vs 5100078918 (0.74)
+tally,PMT-2069,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (80.00) ROUND_HALF_UP"
+tally,PMT-2070,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (164.00) ROUND_HALF_UP"
+tally,PMT-2074,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2077,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (91.00) ROUND_HALF_UP"
+tally,PMT-2080,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (213.00) ROUND_HALF_UP"
+tally,PMT-2081,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2886.00) ROUND_HALF_UP"
+tally,PMT-2082,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (8759.00) ROUND_HALF_UP"
+tally,PMT-2085,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3315.00) ROUND_HALF_UP"
+tally,PMT-2088,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (324.00) ROUND_HALF_UP"
+tally,PMT-2089,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2090,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2097,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2098,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (982.00) ROUND_HALF_UP"
+tally,PMT-2099,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2100,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2101,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (87.00) ROUND_HALF_UP"
+tally,PMT-2103,needs_review,Ambiguous candidates: 5100078676 (0.75) vs 5100078906 (0.75)
+tally,PMT-2106,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (71.00) ROUND_HALF_UP"
+tally,PMT-2107,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2110,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (160.00) ROUND_HALF_UP"
+tally,PMT-2111,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (252.00) ROUND_HALF_UP"
+tally,PMT-2113,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (80.00) ROUND_HALF_UP"
+tally,PMT-2114,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (3326.00) ROUND_HALF_UP"
+tally,PMT-2116,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (3893.00) ROUND_HALF_UP"
+tally,PMT-2119,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2218.00) ROUND_HALF_UP"
+tally,PMT-2120,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3548.00) ROUND_HALF_UP"
+tally,PMT-2121,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2122,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2124,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2125,needs_review,Ambiguous candidates: 5100078669 (0.75) vs 5100078934 (0.75)
+tally,PMT-2126,needs_review,Combined candidate pool (15) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2127,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (935.00) ROUND_HALF_UP"
+tally,PMT-2128,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1199.00) ROUND_HALF_UP"
+tally,PMT-2129,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2130,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (70.00) ROUND_HALF_UP"
+tally,PMT-2139,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (270.00) ROUND_HALF_UP"
+tally,PMT-2142,needs_review,Combined candidate pool (11) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2145,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (146.00) ROUND_HALF_UP"
+tally,PMT-2146,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (41.00) ROUND_HALF_UP"
+tally,PMT-2147,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (95.00) ROUND_HALF_UP"
+tally,PMT-2149,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (251.00) ROUND_HALF_UP"
+tally,PMT-2150,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2151,needs_review,Ambiguous candidates: 5100078693 (0.75) vs 5100078887 (0.75)
+tally,PMT-2153,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (198.00) ROUND_HALF_UP"
+tally,PMT-2155,needs_review,Ambiguous candidates: 5100078899 (0.75) vs 5100079066 (0.75)
+tally,PMT-2156,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (16937.00) ROUND_HALF_UP"
+tally,PMT-2158,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4227.00) ROUND_HALF_UP"
+tally,PMT-2160,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (864.00) ROUND_HALF_UP"
+tally,PMT-2161,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (14758.00) ROUND_HALF_UP"
+tally,PMT-2162,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3543.00) ROUND_HALF_UP"
+tally,PMT-2163,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2164,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2165,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (1512.00) ROUND_HALF_UP"
+tally,PMT-2168,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (149.00) ROUND_HALF_UP"
+tally,PMT-2170,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2171,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2173,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (115.00) ROUND_HALF_UP"
+tally,PMT-2176,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2345.00) ROUND_HALF_UP"
+tally,PMT-2177,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1437.00) ROUND_HALF_UP"
+tally,PMT-2178,needs_review,Combined candidate pool (9) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2179,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2185,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (20984.00) ROUND_HALF_UP"
+tally,PMT-2189,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2195,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2198,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (110.00) ROUND_HALF_UP"
+tally,PMT-2199,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (49.00) ROUND_HALF_UP"
+tally,PMT-2202,needs_review,Amount mismatch or insufficient evidence
+tally,PMT-2203,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5548.00) ROUND_HALF_UP"
+tally,PMT-2204,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3013.00) ROUND_HALF_UP"
+tally,PMT-2210,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (180.00) ROUND_HALF_UP"
+tally,PMT-2213,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (257.00) ROUND_HALF_UP"
+tally,PMT-2214,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2215,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (383.00) ROUND_HALF_UP"
+tally,PMT-2219,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (280.00) ROUND_HALF_UP"
+tally,PMT-2225,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4986.00) ROUND_HALF_UP"
+tally,PMT-2228,needs_review,Ambiguous candidates: 5100079136 (0.74) vs 5100079150 (0.74)
+tally,PMT-2230,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2232,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2233,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2234,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (54.00) ROUND_HALF_UP"
+tally,PMT-2237,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2239,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2241,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (81.00) ROUND_HALF_UP"
+tally,PMT-2242,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2243,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (227.00) ROUND_HALF_UP"
+tally,PMT-2246,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (77.00) ROUND_HALF_UP"
+tally,PMT-2249,needs_review,Ambiguous candidates: 5100078879 (0.75) vs 5100078960 (0.75)
+tally,PMT-2253,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (6534.00) ROUND_HALF_UP"
+tally,PMT-2256,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (48.00) ROUND_HALF_UP"
+tally,PMT-2258,needs_review,Ambiguous candidates: 5100079008 (0.62) vs 5100079116 (0.62)
+tally,PMT-2263,needs_review,Ambiguous candidates: 5100079321 (0.75) vs 5100079473 (0.75)
+tally,PMT-2264,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (921.00) ROUND_HALF_UP"
+tally,PMT-2270,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2271,needs_review,Combined candidate pool (11) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2275,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3154.00) ROUND_HALF_UP"
+tally,PMT-2276,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (292.00) ROUND_HALF_UP"
+tally,PMT-2277,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (225.00) ROUND_HALF_UP"
+tally,PMT-2278,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (107.00) ROUND_HALF_UP"
+tally,PMT-2281,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (169.00) ROUND_HALF_UP"
+tally,PMT-2282,needs_review,Ambiguous candidates: 5100078978 (0.75) vs 5100078995 (0.75)
+tally,PMT-2283,needs_review,Combined candidate pool (18) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2286,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (231.00) ROUND_HALF_UP"
+tally,PMT-2288,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (78.00) ROUND_HALF_UP"
+tally,PMT-2291,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2292,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2293,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (195.00) ROUND_HALF_UP"
+tally,PMT-2294,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (65.00) ROUND_HALF_UP"
+tally,PMT-2299,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (3229.00) ROUND_HALF_UP"
+tally,PMT-2302,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (2584.00) ROUND_HALF_UP"
+tally,PMT-2303,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (18521.00) ROUND_HALF_UP"
+tally,PMT-2304,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2305,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2306,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (171.00) ROUND_HALF_UP"
+tally,PMT-2308,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2311,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2172.00) ROUND_HALF_UP"
+tally,PMT-2313,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2316,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (46.00) ROUND_HALF_UP"
+tally,PMT-2317,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (31.00) ROUND_HALF_UP"
+tally,PMT-2318,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (447.00) ROUND_HALF_UP"
+tally,PMT-2319,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (3232.00) ROUND_HALF_UP"
+tally,PMT-2321,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4537.00) ROUND_HALF_UP"
+tally,PMT-2322,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (1176.00) ROUND_HALF_UP"
+tally,PMT-2323,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (6743.00) ROUND_HALF_UP"
+tally,PMT-2324,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2325,duplicate,Same payment entered twice (see PMT-2322)
+tally,PMT-2326,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (128.00) ROUND_HALF_UP"
+tally,PMT-2329,needs_review,Ambiguous candidates: 5100079104 (0.75) vs 5100079244 (0.75)
+tally,PMT-2330,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2337,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2338,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (181.00) ROUND_HALF_UP"
+tally,PMT-2341,needs_review,Combined candidate pool (16) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2347,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1134.00) ROUND_HALF_UP"
+tally,PMT-2348,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (3029.00) ROUND_HALF_UP"
+tally,PMT-2353,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2356,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2357,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2358,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3243.00) ROUND_HALF_UP"
+tally,PMT-2359,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3314.00) ROUND_HALF_UP"
+tally,PMT-2361,duplicate,Same payment entered twice (see PMT-2354)
+tally,PMT-2362,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (46.00) ROUND_HALF_UP"
+tally,PMT-2363,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (2466.00) ROUND_HALF_UP"
+tally,PMT-2365,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3898.00) ROUND_HALF_UP"
+tally,PMT-2367,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (219.00) ROUND_HALF_UP"
+tally,PMT-2373,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2374,needs_review,Combined candidate pool (8) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2375,needs_review,Ambiguous candidates: 5100079200 (0.72) vs 5100079255 (0.72)
+tally,PMT-2377,needs_review,Ambiguous candidates: 5100079327 (0.75) vs 5100079336 (0.75)
+tally,PMT-2378,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2379,needs_review,Ambiguous candidates: 5100079402 (0.75) vs 5100079425 (0.75)
+tally,PMT-2382,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2383,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2385,needs_review,Ambiguous candidates: 5100079242 (0.75) vs 5100079465 (0.75)
+tally,PMT-2389,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (99.00) ROUND_HALF_UP"
+tally,PMT-2390,needs_review,"Party, amount (net of TDS) and date; TDS 0.1% (89.00) ROUND_HALF_UP"
+tally,PMT-2391,needs_review,"Party, amount (net of TDS) and date; TDS 1.0% (1630.00) ROUND_HALF_UP"
+tally,PMT-2393,needs_review,Ambiguous candidates: 5100079253 (0.75) vs 5100079293 (0.75)
+tally,PMT-2394,needs_review,"Party, amount (net of TDS) and date; TDS 10.0% (5302.00) ROUND_HALF_UP"
+tally,PMT-2395,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (945.00) ROUND_HALF_UP"
+tally,PMT-2396,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2397,needs_review,Combined candidate pool (12) exceeds MAX_SUBSET_SIZE=6
+tally,PMT-2399,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2400,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,PMT-2401,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0414,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0416,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0417,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0422,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (10118.00) ROUND_HALF_UP"
+tally,RCT-0423,needs_review,Ambiguous candidates: 9000045174 (0.55) vs 9000045177 (0.55)
+tally,RCT-0424,amount_mismatch,Amount mismatch: voucher 292500.00 vs bank 292476.40
+tally,RCT-0426,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0428,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0433,amount_mismatch,Amount mismatch: voucher 450716.82 vs bank 450699.12
+tally,RCT-0434,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (8724.00) ROUND_HALF_UP"
+tally,RCT-0439,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4347.00) ROUND_HALF_UP"
+tally,RCT-0440,needs_review,Ambiguous candidates: 9000045137 (0.55) vs 9000045140 (0.51)
+tally,RCT-0444,needs_review,Combined candidate pool (10) exceeds MAX_SUBSET_SIZE=6
+tally,RCT-0445,needs_review,Ambiguous candidates: 9000045254 (0.55) vs 9000045137 (0.52)
+tally,RCT-0446,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (6181.00) ROUND_HALF_UP"
+tally,RCT-0447,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0448,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0452,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0453,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0454,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0457,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (7992.00) ROUND_HALF_UP"
+tally,RCT-0469,needs_review,Ambiguous candidates: 9000045302 (0.55) vs 9000045307 (0.55)
+tally,RCT-0470,needs_review,Ambiguous candidates: 9000045246 (0.55) vs 9000045247 (0.55)
+tally,RCT-0473,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (8138.00) ROUND_HALF_UP"
+tally,RCT-0474,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (12640.00) ROUND_HALF_UP"
+tally,RCT-0477,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0483,needs_review,Combined candidate pool (7) exceeds MAX_SUBSET_SIZE=6
+tally,RCT-0484,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (3508.00) ROUND_HALF_UP"
+tally,RCT-0485,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5383.00) ROUND_HALF_UP"
+tally,RCT-0486,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0490,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0491,needs_review,Ambiguous candidates: 9000045517 (0.53) vs 9000045557 (0.53)
+tally,RCT-0493,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5762.00) ROUND_HALF_UP"
+tally,RCT-0494,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (22652.00) ROUND_HALF_UP"
+tally,RCT-0497,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0498,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (20184.00) ROUND_HALF_UP"
+tally,RCT-0500,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (22941.00) ROUND_HALF_UP"
+tally,RCT-0501,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (10727.00) ROUND_HALF_UP"
+tally,RCT-0503,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (6977.00) ROUND_HALF_UP"
+tally,RCT-0504,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0505,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5403.00) ROUND_HALF_UP"
+tally,RCT-0506,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0508,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (15833.00) ROUND_HALF_UP"
+tally,RCT-0510,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0511,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (25774.00) ROUND_HALF_UP"
+tally,RCT-0513,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (34871.00) ROUND_HALF_UP"
+tally,RCT-0514,needs_review,Combined candidate pool (14) exceeds MAX_SUBSET_SIZE=6
+tally,RCT-0516,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (17414.00) ROUND_HALF_UP"
+tally,RCT-0517,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (8274.00) ROUND_HALF_UP"
+tally,RCT-0518,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (19824.00) ROUND_HALF_UP"
+tally,RCT-0519,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0520,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0521,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (15766.00) ROUND_HALF_UP"
+tally,RCT-0526,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0527,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (4690.00) ROUND_HALF_UP"
+tally,RCT-0529,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0530,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0531,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0535,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (17272.00) ROUND_HALF_UP"
+tally,RCT-0537,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (7189.00) ROUND_HALF_UP"
+tally,RCT-0538,needs_review,Ambiguous candidates: 9000045641 (0.53) vs 9000045341 (0.50)
+tally,RCT-0539,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0541,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (11147.00) ROUND_HALF_UP"
+tally,RCT-0542,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (9783.00) ROUND_HALF_UP"
+tally,RCT-0543,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (9721.00) ROUND_HALF_UP"
+tally,RCT-0544,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (16733.00) ROUND_HALF_UP"
+tally,RCT-0550,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0552,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (10818.00) ROUND_HALF_UP"
+tally,RCT-0553,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (21557.00) ROUND_HALF_UP"
+tally,RCT-0557,needs_review,Ambiguous candidates: 9000045701 (0.53) vs 9000045219 (0.50)
+tally,RCT-0559,needs_review,Ambiguous candidates: 9000045427 (0.58) vs 9000045425 (0.55)
+tally,RCT-0560,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0562,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0563,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0564,needs_review,Amount mismatch or insufficient evidence
+tally,RCT-0565,needs_review,Ambiguous candidates: 9000045497 (0.55) vs 9000045709 (0.53)
+tally,RCT-0567,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,RCT-0569,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (13991.00) ROUND_HALF_UP"
+tally,RCT-0570,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (5312.00) ROUND_HALF_UP"
+tally,RCT-0572,needs_review,Combined candidate pool (11) exceeds MAX_SUBSET_SIZE=6
+tally,RCT-0573,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (9227.00) ROUND_HALF_UP"
+tally,RCT-0575,needs_review,"Party, amount (net of TDS) and date; TDS 2.0% (6278.00) ROUND_HALF_UP"
+tally,RCT-0578,unmatched,NON_SAP_PAYMENT_UNMATCHED: Tally voucher has no matching bank transaction
+tally,SA-VCH-TIE,needs_review,Ambiguous candidates: SA-SAP-TIE1 (0.60) vs SA-SAP-TIE2 (0.60)
